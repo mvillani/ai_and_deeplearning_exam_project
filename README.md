@@ -18,3 +18,21 @@ Assicurati di avere **Python 3.10+** installato, quindi installa le librerie nec
 
 ```bash
 pip install pandas ddgs
+
+# Fanpage Classification Dataset Pipeline
+
+Pipeline riproducibile in Python per arricchire un checkpoint di articoli di `fanpage.it` recuperando gli URL mancanti e generare dataset di classificazione stratificati (`train`, `dev`, `test`) con split congelati persistenti.
+
+## Struttura della Pipeline
+
+1. **`retry_crawler.py`** — Recupera gli URL mancanti interrogando DuckDuckGo tramite snippet deterministici estratti dal testo dell'articolo ed estrae la categoria dall'URL (`url_category`).
+2. **`prepare_splits.py`** — Pulisce e deduplica il checkpoint, rileva eventuali conflitti di etichettatura e crea gli split stratificati congelando gli ID (`dataset_index`) di `dev` e `test` in un file JSON persistente.
+
+---
+
+## Requisiti e Installazione
+
+Assicurati di avere **Python 3.10+** installato, quindi installa tutte le dipendenze necessarie:
+
+```bash
+pip install pandas ddgs scikit-learn
