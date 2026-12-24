@@ -1,5 +1,5 @@
 # ai_and_deeplearning_exam_project
-Exam Project for Artificial Intelligence and Deep Learning course ,  Prof. Roberto Basili Tor Vergata University Rome -  preliminary work for master thesis
+Exam Project for Artificial Intelligence and Deep Learning course (https://datasciencepa.uniroma2.it/public/datasciencepa/files/Syllabus_Deep_Learning_23-24.pdf),  Prof. Roberto Basili Tor Vergata University Rome -  preliminary work for master thesis
 
 # Fanpage URL Recovery Crawler
 
